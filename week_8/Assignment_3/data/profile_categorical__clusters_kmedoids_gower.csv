@@ -1,0 +1,43 @@
+clusters_kmedoids_gower,feature,category,proportion
+1,Engagement_level,High,0.41
+1,Engagement_level,Low,0.09
+1,Engagement_level,Medium,0.5
+2,Engagement_level,High,0.02
+2,Engagement_level,Low,0.79
+2,Engagement_level,Medium,0.18
+1,Tech_literacy_level,High,0.29
+1,Tech_literacy_level,Low,0.04
+1,Tech_literacy_level,Medium,0.68
+2,Tech_literacy_level,High,0.01
+2,Tech_literacy_level,Low,0.94
+2,Tech_literacy_level,Medium,0.05
+1,Home_internet_plan_binary,No,0.26
+1,Home_internet_plan_binary,Yes,0.74
+2,Home_internet_plan_binary,No,0.7
+2,Home_internet_plan_binary,Yes,0.3
+1,International plan,No,0.18
+1,International plan,Yes,0.82
+2,International plan,No,0.37
+2,International plan,Yes,0.63
+1,Region_updated,Midwest,0.22
+1,Region_updated,Northeast,0.2
+1,Region_updated,Southeast,0.15
+1,Region_updated,Southwest,0.2
+1,Region_updated,West Coast,0.22
+2,Region_updated,Midwest,0.18
+2,Region_updated,Northeast,0.2
+2,Region_updated,Southeast,0.24
+2,Region_updated,Southwest,0.18
+2,Region_updated,West Coast,0.19
+1,town_size_updated,Extra-Large,0.17
+1,town_size_updated,Large,0.18
+1,town_size_updated,Medium,0.21
+1,town_size_updated,Mega-City,0.15
+1,town_size_updated,Small,0.28
+1,town_size_updated,Unknown,0.0
+2,town_size_updated,Extra-Large,0.17
+2,town_size_updated,Large,0.18
+2,town_size_updated,Medium,0.21
+2,town_size_updated,Mega-City,0.15
+2,town_size_updated,Small,0.29
+2,town_size_updated,Unknown,0.0

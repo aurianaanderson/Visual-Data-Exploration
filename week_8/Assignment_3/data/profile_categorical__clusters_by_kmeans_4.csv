@@ -1,0 +1,79 @@
+clusters_by_kmeans_4,feature,category,proportion
+1,Engagement_level,High,0.04
+1,Engagement_level,Low,0.55
+1,Engagement_level,Medium,0.41
+2,Engagement_level,High,0.47
+2,Engagement_level,Low,0.01
+2,Engagement_level,Medium,0.52
+3,Engagement_level,High,0.93
+3,Engagement_level,Medium,0.07
+4,Engagement_level,Low,0.82
+4,Engagement_level,Medium,0.18
+1,Tech_literacy_level,High,0.0
+1,Tech_literacy_level,Low,0.72
+1,Tech_literacy_level,Medium,0.28
+2,Tech_literacy_level,High,0.3
+2,Tech_literacy_level,Low,0.03
+2,Tech_literacy_level,Medium,0.67
+3,Tech_literacy_level,High,0.79
+3,Tech_literacy_level,Medium,0.21
+4,Tech_literacy_level,Low,0.83
+4,Tech_literacy_level,Medium,0.17
+1,Home_internet_plan_binary,No,0.65
+1,Home_internet_plan_binary,Yes,0.35
+2,Home_internet_plan_binary,No,0.32
+2,Home_internet_plan_binary,Yes,0.68
+3,Home_internet_plan_binary,No,0.12
+3,Home_internet_plan_binary,Yes,0.88
+4,Home_internet_plan_binary,No,0.59
+4,Home_internet_plan_binary,Yes,0.41
+1,International plan,No,0.03
+1,International plan,Yes,0.97
+2,International plan,No,0.18
+2,International plan,Yes,0.82
+3,International plan,No,0.03
+3,International plan,Yes,0.97
+4,International plan,No,0.58
+4,International plan,Yes,0.42
+1,Region_updated,Midwest,0.21
+1,Region_updated,Northeast,0.2
+1,Region_updated,Southeast,0.19
+1,Region_updated,Southwest,0.18
+1,Region_updated,West Coast,0.21
+2,Region_updated,Midwest,0.2
+2,Region_updated,Northeast,0.19
+2,Region_updated,Southeast,0.2
+2,Region_updated,Southwest,0.19
+2,Region_updated,West Coast,0.22
+3,Region_updated,Midwest,0.21
+3,Region_updated,Northeast,0.18
+3,Region_updated,Southeast,0.17
+3,Region_updated,Southwest,0.24
+3,Region_updated,West Coast,0.2
+4,Region_updated,Midwest,0.19
+4,Region_updated,Northeast,0.21
+4,Region_updated,Southeast,0.21
+4,Region_updated,Southwest,0.2
+4,Region_updated,West Coast,0.19
+1,town_size_updated,Extra-Large,0.17
+1,town_size_updated,Large,0.18
+1,town_size_updated,Medium,0.21
+1,town_size_updated,Mega-City,0.14
+1,town_size_updated,Small,0.3
+2,town_size_updated,Extra-Large,0.17
+2,town_size_updated,Large,0.17
+2,town_size_updated,Medium,0.22
+2,town_size_updated,Mega-City,0.16
+2,town_size_updated,Small,0.29
+3,town_size_updated,Extra-Large,0.15
+3,town_size_updated,Large,0.21
+3,town_size_updated,Medium,0.2
+3,town_size_updated,Mega-City,0.16
+3,town_size_updated,Small,0.27
+3,town_size_updated,Unknown,0.0
+4,town_size_updated,Extra-Large,0.18
+4,town_size_updated,Large,0.18
+4,town_size_updated,Medium,0.21
+4,town_size_updated,Mega-City,0.15
+4,town_size_updated,Small,0.28
+4,town_size_updated,Unknown,0.0

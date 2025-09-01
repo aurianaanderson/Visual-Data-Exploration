@@ -1,0 +1,33 @@
+Cluster,Feature,Z_Score
+1,Engagement_score,-0.53
+2,Engagement_score,0.84
+3,Engagement_score,-0.4
+4,Engagement_score,-0.77
+1,Tech_literacy_score,-0.62
+2,Tech_literacy_score,0.93
+3,Tech_literacy_score,-0.51
+4,Tech_literacy_score,-0.76
+1,Average_monthly_data_usage,-0.42
+2,Average_monthly_data_usage,0.05
+3,Average_monthly_data_usage,-0.09
+4,Average_monthly_data_usage,-0.44
+1,Telecom provider tenure,-0.02
+2,Telecom provider tenure,-0.15
+3,Telecom provider tenure,0.25
+4,Telecom provider tenure,0.1
+1,Voice_service_usage_clean,-0.03
+2,Voice_service_usage_clean,-0.09
+3,Voice_service_usage_clean,0.17
+4,Voice_service_usage_clean,0.05
+1,Streaming hours,0.14
+2,Streaming hours,0.01
+3,Streaming hours,-0.14
+4,Streaming hours,-0.04
+1,Annual Household income,-0.15
+2,Annual Household income,0.17
+3,Annual Household income,0.03
+4,Annual Household income,-0.2
+1,Debt to income ratio,-0.25
+2,Debt to income ratio,0.04
+3,Debt to income ratio,0.15
+4,Debt to income ratio,0.04

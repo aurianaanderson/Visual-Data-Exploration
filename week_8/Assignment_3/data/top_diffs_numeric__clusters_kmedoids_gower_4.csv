@@ -1,0 +1,13 @@
+cluster,feature,z_score,direction
+1,Tech_literacy_score,-0.62,below
+1,Engagement_score,-0.53,below
+1,Average_monthly_data_usage,-0.42,below
+2,Tech_literacy_score,0.93,above
+2,Engagement_score,0.84,above
+2,Annual Household income,0.17,above
+3,Tech_literacy_score,-0.51,below
+3,Engagement_score,-0.4,below
+3,Telecom provider tenure,0.25,above
+4,Engagement_score,-0.77,below
+4,Tech_literacy_score,-0.76,below
+4,Average_monthly_data_usage,-0.44,below
